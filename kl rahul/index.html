@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KL Rahul Fan Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #34495e;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #1abc9c;
+    }
+    section {
+      display: none;
+      padding: 20px;
+      text-align: center;
+    }
+    section.active {
+      display: block;
+    }
+    img {
+      max-width: 300px;
+      border-radius: 10px;
+      margin: 10px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>KL Rahul Fan Page</h1>
+    <p>Indian Cricketer | Wicketkeeper-Batsman</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('career')">Career</a>
+    <a href="#" onclick="showPage('gallery')">Gallery</a>
+  </nav>
+
+  <!-- Home Page -->
+  <section id="home" class="active">
+    <h2>Welcome to KL Rahul's Fan Page</h2>
+    <p>Kannanur Lokesh Rahul, popularly known as KL Rahul, is an Indian international cricketer. 
+       He plays as a right-handed wicketkeeper-batsman and has represented India across all formats.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2avldD4_3_4fbZpfZ-uklcHkgFR3r4z_L0A&s" alt="KL Rahul 1">
+  </section>
+
+  <!-- Career Page -->
+  <section id="career">
+    <h2>Career Highlights</h2>
+    <ul style="text-align:left; max-width:600px; margin:auto; font-size:18px;">
+      <li>Debuted in Test cricket for India in 2014 against Australia.</li>
+      <li>Scored centuries in all three formats of the game.</li>
+      <li>One of the few Indian batsmen to score a century on ODI debut.</li>
+      <li>Captain of Lucknow Super Giants in IPL.</li>
+      <li>Known for his stylish batting and reliable wicketkeeping skills.</li>
+    </ul>
+  </section>
+
+  <!-- Gallery Page -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Some amazing moments of KL Rahul:</p>
+    <img src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202504/kl-rahul-10152589-1x1_0.jpg?VersionId=HBatLrwqlIEuLSdhFrcaYwV_l.3_9Qw2" alt="KL Rahul 2">
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-7TiLUqU1mMIbYj9wPuD5DfWvua7tbIs59w&s" alt="KL Rahul batting">
+  </section>
+
+  <footer>
+    <p>© 2025 KL Rahul Fan Page | Made with ❤️</p>
+  </footer>
+
+  <script>
+    function showPage(pageId) {
+      let sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.classList.remove("active"));
+      document.getElementById(pageId).classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
